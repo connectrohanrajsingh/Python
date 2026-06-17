@@ -1,0 +1,26 @@
+{
+    "R": {
+        "pronounce": "Rock",
+        "result": {
+            "S": "You WON!, Congrats on getting Rock, Opponent chose Scissors that got crushed by Rock.",
+            "R": "Tied, Both of You and Opponent chose Rock so no one wins.",
+            "P": "Opponent WON!, Congrats on getting Rock, You chose Rock that got covered by Paper."
+        }
+    },
+    "P": {
+        "pronounce": "Paper",
+        "result": {
+            "R": "You WON!, Congrats on getting Paper, Opponent chose Rock that got covered by Paper.",
+            "P": "Tied, Both of You and Opponent chose Paper so no one wins.",
+            "S": "Opponent WON!, Congrats on getting Scissors, You chose Paper that got cut down by Scissors."
+        }
+    },
+    "S": {
+        "pronounce": "Scissors",
+        "result": {
+            "P": "You WON!, Congrats on getting Scissors, Opponent chose Paper that got cut down by Scissors.",
+            "S": "Tied, Both of You and Opponent chose Scissors so no one wins.",
+            "R": "Opponent WON!, Congrats on getting Rock, You chose Scissors that left broken."
+        }
+    }
+}
